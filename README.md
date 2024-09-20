@@ -6,7 +6,7 @@ This is a design for a 3D-printable enclosure for the [nRF52833 Development Kit]
 <img src="images/enclosure-2.jpg" alt="view of enclosure side" width="400"/>
 
 ## 3D printing
-This process will require access to your own 3D printer or you the [Duke Co-Lab printers](https://oit.duke.edu/service/3d-printing/). The print time is approximately 7 hours. The included gcode file is for the Ultimaker S3 and was sliced using Ultimaker Cura with the PLA Fast Engineering 0.2mm profile.
+This process will require access to a 3D printer such as the [Duke Co-Lab printers](https://oit.duke.edu/service/3d-printing/). The print time is approximately 7 hours. The included gcode file is for the Ultimaker S3 and was sliced using Ultimaker Cura with the PLA Fast Engineering 0.2mm profile.
 
 1. Start by downloading the [nrf-dk-enclosure-ultimaker-s3.gcode](nrf-dk-enclosure-ultimaker-s3.gcode) file.
 2. You can upload this file directly to [3DPrinterOS](https://duke.3dprinteros.com/). You might need to click the "Save" button on the right of the interface after you upload.
