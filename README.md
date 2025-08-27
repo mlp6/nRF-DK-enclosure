@@ -8,8 +8,8 @@ This is a design for a 3D-printable enclosure for the [nRF52833 Development Kit]
 ## 3D printing
 This process will require access to a 3D printer such as the [Duke Co-Lab printers](https://oit.duke.edu/service/3d-printing/). The print time is approximately 7 hours. The included gcode file is for the Ultimaker S3 and was sliced using Ultimaker Cura with the PLA Fast Engineering 0.2mm profile.
 
-1. Start by downloading the [nrf-dk-enclosure-ultimaker-s3.gcode](nrf-dk-enclosure-ultimaker-s3.gcode) file.
-2. You can upload this file directly to [3DPrinterOS](https://duke.3dprinteros.com/). You might need to click the "Save" button on the right of the interface after you upload.
+1. Start by downloading the [nrf-dk-enclosure.stl](nrf-dk-enclosure.stl) file.
+2. You can upload this file to [3DPrinterOS](https://duke.3dprinteros.com/). You can slice this with the default slicer (no supports, outer brim only).
 3. After printing the enclosure, you will need 4 M2 screws to attach the nRF52833 DK to the lower case.
 
 Note: when opening and closing the enclosure, make sure to first align the single tab on the end of the upper case before squeezing the two triangle cutouts to clip the enclosure together.
