@@ -15,7 +15,7 @@ This process will require access to a 3D printer such as the [Duke Co-Lab printe
 Note: when opening and closing the enclosure, make sure to first align the single tab on the end of the upper case before squeezing the two triangle cutouts to clip the enclosure together.
 
 ## Customization
-If you are familiar with CAD software, there are [STL](nrf-dk-enclosure.stl) and [Blender](nrf-dk-enclosure.blend) files included. You can use these to customize the enclosure to your liking.
+If you are familiar with CAD software, there are STL and [Blender](nrf-dk-enclosure.blend) files included. You can use these to customize the enclosure to your liking.
 
 ## Resources used
 - Original [nRF52840 DK case](https://www.printables.com/model/625719-nrf52840-helmet-case-for-the-nordic-semiconductor)
